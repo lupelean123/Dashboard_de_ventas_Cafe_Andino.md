@@ -14,3 +14,16 @@ Café Andino registra miles de ventas diarias sin una herramienta que las centra
 - [ ] Insights y recomendaciones
 
 
+#### Contexto
+
+Café Andino vende café en grano, molido y en cápsulas por tres canales: Online, Tienda y Mayorista. Tiene cinco sucursales repartidas en tres regiones (Occidente, Oriente y Sur). Cada día se registran ventas con detalle de producto, cliente, canal, precio y descuento. El problema es que esos datos están en un único archivo plano y nadie los consolida. Por eso la gerencia no puede ver con claridad qué está funcionando y qué no.
+
+
+#### Preguntas que el análisis tiene que responder
+
+1. ¿Cómo evolucionan la facturación neta y la cantidad de unidades entre 2022 y 2024? ¿Hay estacionalidad?
+2. ¿Qué canal y qué sucursal aportan más ingreso neto y mejor ticket promedio?
+3. ¿Qué productos, líneas y presentaciones son los más rentables?
+4. ¿Cuánto ingreso se pierde por descuentos? ¿Las ventas con descuento tienen más unidades por transacción?
+5. ¿Qué tipo de cliente (Minorista, Horeca, Corporativo) y qué segmento conviene priorizar?
+6. ¿En qué franjas horarias se concentran las ventas?
