@@ -1,2 +1,5 @@
-# Dashboard_de_ventas_Cafe_Andino.md
+# Dashboard de ventas Café Andino
+
+![Estado](https://img.shields.io/badge/estado-en%20construcci%C3%B3n-yellow)
+
 Café Andino registra miles de ventas diarias sin una herramienta que las centralice. Este proyecto construye un modelo de datos y un dashboard en Power BI para identificar qué canales, productos y clientes impulsan la facturación y si los descuentos restan rentabilidad.
