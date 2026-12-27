@@ -35,3 +35,17 @@ Café Andino vende café en grano, molido y en cápsulas por tres canales: Onlin
 
 
 
+El dataset tiene **838.080 filas y 24 columnas**. Cada fila es una venta de Café Andino, entre el 01/01/2022 y el 31/12/2024. Todas las cifras de abajo usan el total de filas, incluidas las repetidas.
+
+## Columnas y tipos
+
+| Tipo | Cantidad | Columnas |
+|---|---|---|
+| Identificadores | 2 | `id_venta` (único por fila), `id_cliente` (1.480 distintos) |
+| Fecha y hora | 2 | `fecha_venta` (día/mes/año), `hora_venta` (de 08:00 a 21:45, cada 15 min) |
+| Texto: venta | 3 | `canal_venta` (3 valores), `sucursal` (5), `region_sucursal` (3) |
+| Texto: cliente | 5 | `nombre_cliente` (400), `tipo_cliente` (3), `segmento_cliente` (3), `ciudad_cliente` (8), `zona_cliente` (8) |
+| Texto: producto | 6 | `nombre_producto` (5), `categoria_producto` (3), `linea_producto` (4), `presentacion` (3), `origen_cafe` (2), `tipo_tueste` (3) |
+| Numéricas | 6 | `precio_unitario`, `cantidad`, `descuento_porcentaje`, `total_bruto`, `total_descuento`, `total_neto` |
+
+
