@@ -27,3 +27,11 @@ Café Andino vende café en grano, molido y en cápsulas por tres canales: Onlin
 4. ¿Cuánto ingreso se pierde por descuentos? ¿Las ventas con descuento tienen más unidades por transacción?
 5. ¿Qué tipo de cliente (Minorista, Horeca, Corporativo) y qué segmento conviene priorizar?
 6. ¿En qué franjas horarias se concentran las ventas?
+
+
+#### tabla cruda
+
+<img width="226" height="530" alt="image" src="https://github.com/user-attachments/assets/6c881709-73d7-419d-9780-c4b320731c52" />
+
+
+
